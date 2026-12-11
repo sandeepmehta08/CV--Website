@@ -14,9 +14,16 @@ export default function Home() {
       </Section>
 
       <Section title="skills i have">
-        <div className="flex flex-wrap gap-2.5">
-          {skills.map((s) => (
-            <TagPill key={s}>{s}</TagPill>
+        <div className="space-y-4">
+          {skills.map((group) => (
+            <div key={group.category} className="space-y-2">
+              <h3 className="text-sm font-medium text-fg">{group.category}</h3>
+              <div className="flex flex-wrap gap-2">
+                {group.items.map((s) => (
+                  <TagPill key={s}>{s}</TagPill>
+                ))}
+              </div>
+            </div>
           ))}
         </div>
       </Section>

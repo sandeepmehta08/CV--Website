@@ -50,25 +50,46 @@ export const experience: Entry[] = [
   },
 ];
 
-export const skills = [
-  "Python",
-  "R",
-  "SQL",
-  "Stata",
-  "Excel",
-  "Power BI",
-  "Tableau",
-  "Pandas",
-  "NumPy",
-  "Matplotlib",
-  "Data Visualization",
-  "Data Analysis",
-  "Statistical Modeling",
-  "Time Series Analysis",
-  "Econometrics",
-  "Quantitative Research",
-  "Policy Research",
-  "Policy Writing",
+export type SkillGroup = {
+  category: string;
+  items: string[];
+};
+
+export const skills: SkillGroup[] = [
+  {
+    category: "Expertise Area",
+    items: [
+      "Data Analytics",
+      "AI/ML Fundamentals",
+      "Exploratory Data Analysis (EDA)",
+      "Statistical Analysis",
+      "Business Insight Generation",
+      "Data Visualization",
+      "Data Analysis",
+      "Statistical Modeling",
+      "Time Series Analysis",
+      "Econometrics",
+      "Quantitative Research",
+      "Policy Research",
+      "Policy Writing",
+    ],
+  },
+  {
+    category: "Languages",
+    items: ["Python", "SQL", "R", "SPSS", "Stata"],
+  },
+  {
+    category: "Frameworks & Libraries",
+    items: ["Pandas", "NumPy", "Seaborn", "Matplotlib", "Plotly", "Scikit-learn"],
+  },
+  {
+    category: "Tools",
+    items: ["BigQuery", "Power BI", "Tableau", "Excel", "Git", "GitHub", "Jupyter Notebook"],
+  },
+  {
+    category: "Cloud Platforms & Services",
+    items: ["Google Cloud Platform (GCP)"],
+  },
 ];
 
 export const openSource: Entry[] = [
