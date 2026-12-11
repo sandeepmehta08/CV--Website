@@ -169,22 +169,20 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Customer Predictive Value Modelling",
-    url: "https://github.com/sandeepmehta08",
-    thumbnail: "/projects/customer-value.png",
-    date: "Nov 2025 – Dec 2025",
+    title: "GA4 E-Commerce Funnel & Product Analytics",
+    url: "https://ga-4-e-commerce-funnel-product-anal.vercel.app/dashboard.html",
+    thumbnail: "/projects/ga4-ecommerce.jpg",
     bullets: [
-      "Analyzed **500K+** retail transaction records to identify key revenue drivers across products, customers, and countries.",
-      "Identified top-performing products and high-value customer segments based on revenue and purchasing behavior.",
-      "Derived actionable insights to support AI/ML use cases such as customer value prediction and segmentation.",
+      "Queried Google's public GA4 e-commerce dataset using **SQL** in **BigQuery** to analyse user sessions and website interactions across the shopping journey.",
+      "Performed session-level funnel analysis to identify drop-offs across product views, cart, checkout, and purchases.",
+      "Evaluated conversion patterns across traffic channels, devices, and product categories to identify bottlenecks and derive actionable business recommendations.",
     ],
-    tags: ["Pandas", "NumPy", "Datetime", "Plotly"],
+    tags: ["Python", "SQL", "BigQuery", "Pandas", "Plotly"],
   },
   {
     title: "India's Economic Growth Analysis",
-    url: "https://github.com/sandeepmehta08",
+    url: "https://india-economic-growth-analysis.vercel.app/",
     thumbnail: "/projects/india-growth.png",
-    date: "Jan 2025 – Feb 2025",
     bullets: [
       "Conducted exploratory data analysis (EDA) on **60+ years** of India's macroeconomic data, focusing on GDP and key economic indicators.",
       "Analyzed structural breaks, cyclical patterns, and shock periods in economic growth.",
@@ -196,13 +194,23 @@ export const projects: Project[] = [
     title: "Retail Price Elasticity Analysis",
     url: "https://github.com/sandeepmehta08",
     thumbnail: "/projects/price-elasticity.png",
-    date: "July 2025 – Aug 2025",
     bullets: [
       "Analyzed **10,000+** retail sales observations to examine the relationship between price and consumer demand.",
       "Estimated price elasticity of demand and derived optimal pricing insights grounded in microeconomic theory.",
       "Quantified revenue impact across different price levels to identify price–revenue trade-offs.",
     ],
     tags: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Statsmodels"],
+  },
+  {
+    title: "Customer Predictive Value Modelling",
+    url: "https://github.com/sandeepmehta08",
+    thumbnail: "/projects/customer-value.png",
+    bullets: [
+      "Analyzed **500K+** retail transaction records to identify key revenue drivers across products, customers, and countries.",
+      "Identified top-performing products and high-value customer segments based on revenue and purchasing behavior.",
+      "Derived actionable insights to support AI/ML use cases such as customer value prediction and segmentation.",
+    ],
+    tags: ["Pandas", "NumPy", "Datetime", "Plotly"],
   },
 ];
 
