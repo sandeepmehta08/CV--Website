@@ -2,7 +2,7 @@ import Hero from "@/components/Hero";
 import Section from "@/components/Section";
 import ExperienceCard from "@/components/ExperienceCard";
 import TagPill from "@/components/TagPill";
-import { experience, skills, education, excites, connect, links } from "@/data/content";
+import { experience, skills, education, excites, links } from "@/data/content";
 
 export default function Home() {
   return (
@@ -10,7 +10,7 @@ export default function Home() {
       <Hero />
 
       <Section title="what i do">
-        {experience.map((e) => <ExperienceCard key={e.role + e.date} {...e} />)}
+        {experience.map((e) => <ExperienceCard key={e.title} {...e} />)}
       </Section>
 
       <Section title="skills i have">
@@ -37,8 +37,7 @@ export default function Home() {
       </Section>
 
       <Section title="let's connect">
-        <p className="leading-relaxed text-muted">{connect}</p>
-        <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+        <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
           {links.map((l) => (
             <li key={l.label}>
               <a href={l.href} target={l.href.startsWith("mailto") ? undefined : "_blank"} rel="noreferrer"

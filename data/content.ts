@@ -1,51 +1,49 @@
 export const site = {
   name: "sandeep mehta",
-  title: "sandeep mehta — policy research & economics",
+  title: "sandeep mehta — product management",
   description:
-    "Policy research at the intersection of data, tech, governance and economics.",
+    "Economics student and product developer in New Delhi, turning ideas into real products.",
   url: "https://sandeepmehta.vercel.app",
 };
 
 export const hero = {
   photo: "/profile.jpg",
-  tagline: "policy research at the intersection of data, tech, governance and economics",
+  tagline: "Interested in product development and building things people actually use.",
   intro:
-    "I'm Sandeep, an economics student and policy researcher digging into how data, tech and governance shape public decisions, from regulation to research notes and everything in between. Explore my work below :)",
+    "I'm Sandeep, an economics student and product developer. I take ideas and turn them into real products, from understanding the problem to designing, building and launching the solution.",
 };
 
 export type Entry = {
-  role: string;
-  company: string;
+  title: string;
+  org: string;
   url?: string;
   date: string;
   logo: string;
   bullets: string[];
-  tags?: string[];
 };
 
 export const experience: Entry[] = [
   {
-    role: "Communications Intern",
-    company: "YLAC",
+    title: "Communications Intern",
+    org: "YLAC",
     url: "https://theylacproject.com/",
     date: "June 2026 – Present",
     logo: "/logos/ylac.png",
     bullets: [
-      "Developed and executed a communications strategy to build greater visibility of YLAC's programs across digital platforms.",
-      "Launched digital campaigns grounded in YLAC's work and aligned with social media trends to improve audience engagement.",
-      "Produced content and designed visual collateral for various social media channels.",
+      "Noticed that YLAC only posted static content. Introduced reels and new formats, and **impressions grew by 31%**.",
+      "Ran Meta ads alongside organic posts for the fellowship, contributing to **28% more responses** from across India.",
+      "Tracked 35+ posts and **146K+ engagements** to decide what to publish next.",
     ],
   },
   {
-    role: "Public Policy Fellow",
-    company: "YLAC",
+    title: "Public Policy Fellow",
+    org: "YLAC",
     url: "https://theylacproject.com/",
     date: "April 2026 – May 2026",
     logo: "/logos/ylac.png",
     bullets: [
-      "Spearheaded live policy research for Lok Sabha MP Malvika Devi on improving agricultural incomes through crop diversification in Odisha.",
-      "Examined agricultural data, farmer income trends, and government policy frameworks using research reports and secondary datasets.",
-      "Constructed evidence-based policy recommendations through comparative analysis of successful agricultural models across Indian states.",
+      "Compared farming models across Indian states in a team of 5, using data on farmer income and crop diversification.",
+      "Turned the findings into policy recommendations **submitted to a Member of Parliament**.",
     ],
   },
 ];
@@ -57,121 +55,39 @@ export type SkillGroup = {
 
 export const skills: SkillGroup[] = [
   {
-    category: "Expertise Area",
-    items: [
-      "Data Analytics",
-      "AI/ML Fundamentals",
-      "Exploratory Data Analysis (EDA)",
-      "Statistical Analysis",
-      "Business Insight Generation",
-      "Data Visualization",
-      "Data Analysis",
-      "Statistical Modeling",
-      "Time Series Analysis",
-      "Econometrics",
-      "Quantitative Research",
-      "Policy Research",
-      "Policy Writing",
-    ],
+    category: "Product & strategy",
+    items: ["Product strategy", "Roadmapping", "User research", "Usability testing", "PRDs", "User stories", "GTM planning", "Success metrics", "Market research"],
   },
   {
-    category: "Languages",
-    items: ["Python", "SQL", "R", "SPSS", "Stata"],
+    category: "Data & analytics",
+    items: ["SQL", "Google Analytics", "Funnel analysis", "A/B testing", "KPI dashboards"],
   },
   {
-    category: "Frameworks & Libraries",
-    items: ["Pandas", "NumPy", "Seaborn", "Matplotlib", "Plotly", "Scikit-learn"],
+    category: "AI",
+    items: ["LLM applications", "RAG", "Prompt engineering", "Claude Code"],
   },
   {
     category: "Tools",
-    items: ["BigQuery", "Power BI", "Tableau", "Excel", "Git", "GitHub", "Jupyter Notebook"],
+    items: ["Figma", "Jira", "Notion", "Power BI", "Excel", "BigQuery", "Google Cloud", "Vercel", "Meta Ads", "GitHub"],
   },
   {
-    category: "Cloud Platforms & Services",
-    items: ["Google Cloud Platform (GCP)"],
-  },
-];
-
-export const openSource: Entry[] = [
-  {
-    role: "Contributor",
-    company: "NVIDIA",
-    url: "https://github.com/NVIDIA/nvcf/pull/1417",
-    date: "Aug 2026",
-    logo: "/logos/nvidia.png",
-    bullets: [
-      "Cut Stargate scale-up wait time by enabling **early readiness detection**, building a sampler that checks backend health every 1s and promotes readiness after 5 stable reads.",
-      "Delivered a production Rust feature to NVIDIA's **nvcf** repo, validated by 349 tests, shipping a stabilization detector with timeout fallback.",
-      "Made warmup tunable across deployments, adopted in **6+ NVIDIA services**, by exposing new CLI/Helm config options.",
-    ],
-    tags: ["Rust", "Helm", "Kubernetes", "Distributed Systems", "CLI Tools"],
-  },
-  {
-    role: "Maintainer",
-    company: "Invisible Notes",
-    url: "https://github.com/navyabijoy/invisible-notes",
-    date: "Aug 2026 - Sep 2026",
-    logo: "/logos/invisible-notes.png",
-    bullets: [
-      "Created and maintain **invisible-notes**, an open-source Electron app for screen-share-invisible sticky notes, growing it to **35 stars** and **20 contributors**.",
-      "Reviewed and merged code for **25 pull requests**, guiding contributor submissions and maintaining code quality across the repo.",
-      "Grew adoption to **160+ downloads**, driving feature direction and prioritizing community-suggested improvements.",
-    ],
-    tags: ["JavaScript", "Electron", "Desktop Apps"],
-  },
-  {
-    role: "Core Contributor",
-    company: "Aden (YC W20)",
-    url: "https://github.com/aden-hive/hive",
-    date: "Mar 2026",
-    logo: "/logos/aden.png",
-    bullets: [
-      "Integrated **7 Databricks MCP tools**, enabling AI agents to query SQL Warehouses, Vector Search indexes, and Unity Catalog functions.",
-      "Engineered a read-only **safety/guardrail layer** for LLM tool-calling, blocking destructive SQL operations.",
-      "Resolved a live multi-session **race condition** via two-layer PID validation across Linux and Windows.",
-    ],
-    tags: ["Python", "LLMs", "MCP", "Databricks"],
-  },
-  {
-    role: "Contributor",
-    company: "GirlScript Summer of Code",
-    date: "Mar 2024 – May 2024",
-    logo: "/logos/gssoc.png",
-    bullets: [
-      "Contributed **Machine Learning models** spanning data preprocessing, training, and evaluation.",
-      "Finished in the **top 0.7% of contributors**, merging **9 PRs** into high-traffic ML repositories.",
-    ],
-    tags: ["Machine Learning", "Python"],
+    category: "Tech",
+    items: ["Python", "TypeScript", "React", "Next.js", "Node.js", "Express", "PostgreSQL", "MongoDB", "Firebase", "Tailwind CSS"],
   },
 ];
 
-export const education = [
+export const education: Entry[] = [
   {
-    title: "B.A (Hons) Business Economics",
-    org: "Delhi University",
-    date: "Aug 2024 – Present",
+    title: "B.A. (Hons.) Business Economics",
+    org: "College of Vocational Studies, Delhi University",
+    date: "2024 – 2027 (expected)",
     logo: "/logos/du.png",
-    bullets: [
-      "**CGPA:** 7.91",
-    ],
+    bullets: ["**GPA:** 7.91/10"],
   },
 ];
-
-export const achievements = {
-  title: "Highlights & Awards",
-  bullets: [
-    "**LeetCode Knight (1909):** Ranked in the top **4%** globally across 800k+ participants. Placed **63** in weekly contest.",
-    "**Google DeepMind Hackathon:** Top 25 Team at Bangalore Hackathon (2026), selected from top 250 participants out of 4000+ applicants.",
-    "**Research:** Presented \"Hybrid Learning and Enhancing Strip Steel Surface Defect Detection Using Adaptive FusionNet Framework\" at an International Conference.",
-    "**Hack Summit 5.0:** Won \"Best Scalable Idea\" and a cash prize among 200+ participants.",
-  ],
-};
 
 export const excites =
-  "I'm drawn to questions about how data and tech shape public decisions. Right now I'm deep into quantitative research and policy analysis, building work that makes sense of complex systems.";
-
-export const connect =
-  "Interested in policy, data and tech, or want to collaborate on research? Feel free to reach out!";
+  "Building products around real use cases, where I know who needs it and why. I enjoy product design, from how something looks to how simple it feels to use. I also love storytelling: explaining an idea so clearly that people want to try it.";
 
 export const links = [
   { label: "email", href: "mailto:sandeepmehta2508.connect@gmail.com" },
@@ -181,71 +97,59 @@ export const links = [
 
 export type Project = {
   title: string;
+  logo: string;
+  summary: string;
   url: string;
-  thumbnail: string;
-  date?: string;
-  bullets: string[];
+  prd: string;
+  repo: string;
+  points: { label: string; text: string }[];
   tags: string[];
 };
 
 export const projects: Project[] = [
   {
-    title: "GA4 E-Commerce Funnel & Product Analytics",
-    url: "https://ga-4-e-commerce-funnel-product-anal.vercel.app/dashboard.html",
-    thumbnail: "/projects/ga4-ecommerce.jpg",
-    bullets: [
-      "Queried Google's public GA4 e-commerce dataset using **SQL** in **BigQuery** to analyse user sessions and website interactions across the shopping journey.",
-      "Performed session-level funnel analysis to identify drop-offs across product views, cart, checkout, and purchases.",
-      "Evaluated conversion patterns across traffic channels, devices, and product categories to identify bottlenecks and derive actionable business recommendations.",
+    title: "Tuple",
+    logo: "/projects/tuple.svg",
+    summary: "Ask your data a question in plain English, and see the proof behind the answer.",
+    url: "https://asktuple.vercel.app",
+    prd: "https://app.notion.com/p/Tuple-Product-Requirements-Document-443f1d75afc9813a8137c066bfc20a60",
+    repo: "https://github.com/sandeepmehta08/tuple",
+    points: [
+      { label: "Problem", text: "People who don't know SQL wait on an analyst for simple answers. General AI chat tools are quicker, but they can make up numbers." },
+      { label: "Decision", text: "Show the exact query behind every database answer, and only ever **read** the data. Dashboards and team workspaces stayed out of this version." },
+      { label: "Pricing", text: "50 free questions, then bring your own AI key from any of 5 providers, **with no markup**." },
+      { label: "Result", text: "I tested it with 30+ non-technical users, and **85% got a correct answer on their own**." },
     ],
-    tags: ["Python", "SQL", "BigQuery", "Pandas", "Plotly"],
+    tags: ["Usability testing", "MVP scoping", "Pricing", "Next.js", "PostgreSQL", "Gemini"],
   },
   {
-    title: "India's Economic Growth Analysis",
-    url: "https://india-economic-growth-analysis.vercel.app/",
-    thumbnail: "/projects/india-growth.png",
-    bullets: [
-      "Conducted exploratory data analysis (EDA) on **60+ years** of India's macroeconomic data, focusing on GDP and key economic indicators.",
-      "Analyzed structural breaks, cyclical patterns, and shock periods in economic growth.",
-      "Produced decade-wise comparative analysis to capture transitions between stable growth and high-volatility phases.",
+    title: "Vok.AI",
+    logo: "/projects/vok.png",
+    summary: "An AI assistant that phones your leads and tells you who to call back first.",
+    url: "https://vok-ai-tawny.vercel.app",
+    prd: "https://app.notion.com/p/Vok-AI-Product-Requirements-Document-443f1d75afc9814a8447de3103d8a016",
+    repo: "https://github.com/sandeepmehta08/Vok.ai",
+    points: [
+      { label: "Problem", text: "Sales teams get more enquiries than they can call, so good leads wait in the same queue as poor ones." },
+      { label: "Decision", text: "**Three verdicts, not two.** An unsure lead needs a follow-up, not a rejection, even if someone still has to review each maybe." },
+      { label: "Trust", text: "Every verdict comes with a reason and the full transcript, so a person can check it before acting." },
+      { label: "Result", text: "A live demo anyone can try without signing up, and a dashboard with **3 funnel metrics**, from first call to qualified lead." },
     ],
-    tags: ["Pandas", "NumPy", "Matplotlib", "Seaborn"],
+    tags: ["Roadmap", "User flows", "Funnel metrics", "React", "Node.js", "Twilio"],
   },
   {
-    title: "Retail Price Elasticity Analysis",
-    url: "https://github.com/sandeepmehta08",
-    thumbnail: "/projects/price-elasticity.png",
-    bullets: [
-      "Analyzed **10,000+** retail sales observations to examine the relationship between price and consumer demand.",
-      "Estimated price elasticity of demand and derived optimal pricing insights grounded in microeconomic theory.",
-      "Quantified revenue impact across different price levels to identify price–revenue trade-offs.",
+    title: "Klera",
+    logo: "/projects/klera.png",
+    summary: "A retro arcade in the browser: six games, one login, one coin wallet.",
+    url: "https://klera-gaming.vercel.app",
+    prd: "https://app.notion.com/p/Klera-Product-Requirements-Document-443f1d75afc981d0ba6ceb4a7374d1c3",
+    repo: "https://github.com/sandeepmehta08/Klera-Gaming",
+    points: [
+      { label: "Goal", text: "Get players to try more than one game." },
+      { label: "Decision", text: "Share **one login and one coin balance** across all six games. Coins run in test mode, so no real money moves." },
+      { label: "Launch", text: "Took the MVP to a go-to-market stall on campus." },
+      { label: "Result", text: "**350+ players**, and 60% of them tried two or more games." },
     ],
-    tags: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Statsmodels"],
-  },
-  {
-    title: "Customer Predictive Value Modelling",
-    url: "https://github.com/sandeepmehta08",
-    thumbnail: "/projects/customer-value.png",
-    bullets: [
-      "Analyzed **500K+** retail transaction records to identify key revenue drivers across products, customers, and countries.",
-      "Identified top-performing products and high-value customer segments based on revenue and purchasing behavior.",
-      "Derived actionable insights to support AI/ML use cases such as customer value prediction and segmentation.",
-    ],
-    tags: ["Pandas", "NumPy", "Datetime", "Plotly"],
-  },
-];
-
-export const posts = [
-  {
-    emoji: "📝",
-    title: "Building Retrieval Augmented Generation based Chatbots",
-    url: "https://medium.com/@navyabijoy2004/building-retrieval-augmented-generation-based-chatbots-part-1-bea33e8ad078",
-    date: "July 2024",
-  },
-  {
-    emoji: "🧠",
-    title: "Unraveling Tidy Data: Lessons from Hadley Wickham's Research",
-    url: "https://medium.com/@navyabijoy2004/unraveling-tidy-data-lessons-from-hadley-wickhams-research-e9a496e4b021",
-    date: "June 2024",
+    tags: ["Go-to-market", "MVP launch", "Engagement", "React", "Firebase"],
   },
 ];

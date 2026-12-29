@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 
-export default function FadeIn({ children, className = "" }: { children: React.ReactNode; className?: string }) {
+export default function FadeIn({ children }: { children: React.ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   const [show, setShow] = useState(false);
 
@@ -39,7 +39,7 @@ export default function FadeIn({ children, className = "" }: { children: React.R
       ref={ref}
       className={`transition-all duration-700 ease-out motion-reduce:transition-none ${
         show ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0 motion-reduce:opacity-100 motion-reduce:translate-y-0"
-      } ${className}`}
+      }`}
     >
       {children}
     </div>

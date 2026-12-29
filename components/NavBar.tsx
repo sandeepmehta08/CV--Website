@@ -6,7 +6,6 @@ import ThemeToggle from "./ThemeToggle";
 const tabs = [
   { href: "/", label: "Home" },
   { href: "/projects", label: "Projects" },
-  // { href: "/posts", label: "Posts" },
 ];
 
 export default function NavBar() {

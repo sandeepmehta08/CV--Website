@@ -4,6 +4,7 @@ import { ThemeProvider } from "next-themes";
 import "./globals.css";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
+import Eyes from "@/components/Eyes";
 import { site } from "@/data/content";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <NavBar />
           <main className="mx-auto max-w-3xl px-5 pb-24 pt-12">{children}</main>
           <Footer />
+          <Eyes />
         </ThemeProvider>
       </body>
     </html>
