@@ -18,7 +18,7 @@ export type Entry = {
   org: string;
   url?: string;
   date: string;
-  logo: string;
+  logo?: string;
   bullets: string[];
 };
 
@@ -30,6 +30,8 @@ export const experience: Entry[] = [
     date: "June 2026 – Present",
     logo: "/logos/ylac.png",
     bullets: [
+      "Built and launched the Youth in the Loop Summit website for schedule, speakers and sign-ups, with **2,500+ registrations**.",
+      "Analyzed travel data from 34 commuters in **One Less Car**, an experiment with Uber. 22 faced first/last-mile gaps, and 20 were still vehicle-free a week later.",
       "Noticed that YLAC only posted static content. Introduced reels and new formats, and **impressions grew by 31%**.",
       "Ran Meta ads alongside organic posts for the fellowship, contributing to **28% more responses** from across India.",
       "Tracked 35+ posts and **146K+ engagements** to decide what to publish next.",
@@ -48,6 +50,21 @@ export const experience: Entry[] = [
   },
 ];
 
+export const leadership: Entry[] = [
+  {
+    title: "President",
+    org: "Zephyr, Filmmaking and Photography Society",
+    date: "",
+    bullets: ["Lead **150+ members**. Ran 3 events with **3,500+ attendees** and onboarded 8 sponsors."],
+  },
+  {
+    title: "Strategic Communications",
+    org: "Global Shapers Community, New Delhi Hub (World Economic Forum)",
+    date: "",
+    bullets: ["Managed the hub's social media, and wrote and designed content for its Climate Emergency project."],
+  },
+];
+
 export type SkillGroup = {
   category: string;
   items: string[];
@@ -56,11 +73,11 @@ export type SkillGroup = {
 export const skills: SkillGroup[] = [
   {
     category: "Product & strategy",
-    items: ["Product strategy", "Roadmapping", "User research", "Usability testing", "PRDs", "User stories", "GTM planning", "Success metrics", "Market research"],
+    items: ["Product strategy", "Roadmapping", "User research", "Usability testing", "PRDs", "User stories", "MVP scoping", "GTM planning", "Success metrics", "Market research"],
   },
   {
     category: "Data & analytics",
-    items: ["SQL", "Google Analytics", "Funnel analysis", "A/B testing", "KPI dashboards"],
+    items: ["SQL", "Google Analytics", "Funnel analysis", "Cohort analysis", "A/B testing", "KPI dashboards"],
   },
   {
     category: "AI",
@@ -68,11 +85,11 @@ export const skills: SkillGroup[] = [
   },
   {
     category: "Tools",
-    items: ["Figma", "Jira", "Notion", "Power BI", "Excel", "BigQuery", "Google Cloud", "Vercel", "Meta Ads", "GitHub"],
+    items: ["Figma", "Jira", "Notion", "Power BI", "Excel", "BigQuery", "Google Cloud", "Vercel", "Meta Ads", "Git", "GitHub"],
   },
   {
     category: "Tech",
-    items: ["Python", "TypeScript", "React", "Next.js", "Node.js", "Express", "PostgreSQL", "MongoDB", "Firebase", "Tailwind CSS"],
+    items: ["Python", "Pandas", "TypeScript", "React", "Next.js", "Node.js", "Express", "PostgreSQL", "MongoDB", "Firebase", "Tailwind CSS"],
   },
 ];
 

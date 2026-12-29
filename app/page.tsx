@@ -2,7 +2,7 @@ import Hero from "@/components/Hero";
 import Section from "@/components/Section";
 import ExperienceCard from "@/components/ExperienceCard";
 import TagPill from "@/components/TagPill";
-import { experience, skills, education, excites, links } from "@/data/content";
+import { experience, leadership, skills, education, excites, links } from "@/data/content";
 
 export default function Home() {
   return (
@@ -11,6 +11,10 @@ export default function Home() {
 
       <Section title="what i do">
         {experience.map((e) => <ExperienceCard key={e.title} {...e} />)}
+      </Section>
+
+      <Section title="leadership">
+        {leadership.map((e) => <ExperienceCard key={e.title} {...e} />)}
       </Section>
 
       <Section title="skills i have">
