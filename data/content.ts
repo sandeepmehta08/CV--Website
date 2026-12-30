@@ -24,7 +24,7 @@ export type Entry = {
 
 export const experience: Entry[] = [
   {
-    title: "Founder's Office Intern",
+    title: "CEO's Office Intern",
     org: "YLAC",
     url: "https://theylacproject.com/",
     date: "June 2026 – Present",
